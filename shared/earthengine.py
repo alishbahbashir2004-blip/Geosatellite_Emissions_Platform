@@ -6,7 +6,7 @@ import os
 import ee
 
 # Billed/quota'd project; override via EE_PROJECT.
-EE_PROJECT = os.environ.get("EE_PROJECT", "gen-lang-client-0024514649")
+EE_PROJECT = os.environ.get("EE_PROJECT", "geosatellite-aodi-2026")
 
 # Set both for a deployed server (no interactive login available); a service
 # account must be separately added to the project's Earth Engine access list.
